@@ -1,0 +1,14 @@
+{% set cam_lens_ap = ([shot.lens, shot.aperture] | select | list | join(" ")) %}
+{% set cam_parts = ([shot.movement, cam_lens_ap] | select | list | join(", ")) %}
+{% set style_parts = ([shot.lighting, shot.color_grade] | select | list | join("; ")) %}
+Subject & Scene: {{ shot.visual }}
+{% if cam_parts %}
+Camera: {{ cam_parts }}
+{% endif %}
+{% if style_parts %}
+Lighting & Color: {{ style_parts }}
+{% endif %}
+{% if shot.audio %}
+Audio / Ambience: {{ shot.audio }}
+{% endif %}
+Specs: {{ project.aspect_ratio }} | {{ project.fps }}fps | {{ shot.duration }}s

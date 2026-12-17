@@ -1,0 +1,39 @@
+# Complete Shotcraft Example — Midnight Tea House
+project:
+  title: "Midnight Tea House"
+  aspect_ratio: "2.39:1"
+  fps: 24
+
+global_style:
+  lighting: "Warm tungsten lantern glow contrasted with cool rain-washed cobalt street light"
+  color_grade: "35mm Kodak Vision3 film emulation, gentle halation, deep velvety blacks"
+  camera_defaults:
+    lens: "40mm anamorphic"
+    aperture: "f/2.0"
+    movement: "Slow dolly-in"
+
+characters:
+  kenji: "Kenji, a 60-year-old master tea brewer with silver-streaked hair, wire-rimmed glasses, and a dark indigo linen apron"
+  mei: "Mei, a young traveler in a damp charcoal trench coat carrying a vintage leather satchel"
+
+shots:
+  - id: "S01"
+    duration: 5
+    lens: "28mm anamorphic"
+    movement: "Smooth exterior crane down toward the wooden sliding door"
+    visual: "Rain falls steadily over a narrow Kyoto backstreet. Warm lantern light spills onto wet cobblestones as @mei approaches a tiny cedar tea house and slides the shoji door open."
+    audio: "Steady rain on tiled eaves, wooden door sliding smoothly, faint wind chimes"
+
+  - id: "S02"
+    duration: 4
+    lens: "75mm prime"
+    aperture: "f/1.4"
+    movement: "Locked-off macro close-up"
+    visual: "@kenji pours steaming jade-green sencha from a cast-iron kyusu teapot into a handmade ceramic cup, wisps of steam curling through golden lantern light."
+    audio: "Delicate trickle of hot tea, gentle kettle simmer, quiet room tone"
+
+  - id: "S03"
+    duration: 6
+    movement: "Gentle lateral slider shot across the wooden counter"
+    visual: "@kenji slides the steaming cup toward @mei, who wraps both hands around the warm ceramic and exhales with a quiet smile."
+    audio: "Soft ceramic clink on cedar wood, distant rain muffled outside, warm ambient cello note"

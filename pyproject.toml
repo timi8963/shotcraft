@@ -1,0 +1,65 @@
+[build-system]
+requires = ["hatchling>=1.24.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "shotcraft"
+version = "0.1.0"
+description = "Prompt-as-Code CLI for AI video storyboards — validate, compile, and package multi-shot prompts for Google Flow (Veo), Sora, and Kling."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "timi8963" },
+]
+keywords = [
+  "ai-video",
+  "prompt-engineering",
+  "prompt-as-code",
+  "storyboard",
+  "veo",
+  "google-flow",
+  "sora",
+  "kling",
+  "cli",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: End Users/Desktop",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Multimedia :: Video",
+  "Topic :: Software Development :: Build Tools",
+]
+dependencies = [
+  "typer>=0.12.0",
+  "pydantic>=2.7.0",
+  "pyyaml>=6.0.1",
+  "jinja2>=3.1.4",
+  "rich>=13.7.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/timi8963/shotcraft"
+Repository = "https://github.com/timi8963/shotcraft"
+
+[project.scripts]
+shotcraft = "shotcraft.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/shotcraft"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
